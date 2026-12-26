@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "minigames",
+  "version": "1.5.0",
+  "name": "Menu Mini Games",
+  "description": "Mini games and layered Paint in the menus",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.minigames.MiniGamesClient"] },
+  "depends": { "minecraft": "1.21.10", "fabricloader": ">=0.17.0", "fabric-api": "*", "java": ">=21" }
+}
